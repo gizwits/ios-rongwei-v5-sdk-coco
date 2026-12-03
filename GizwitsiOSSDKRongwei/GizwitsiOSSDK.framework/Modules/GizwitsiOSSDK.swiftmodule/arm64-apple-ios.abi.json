@@ -53461,42 +53461,42 @@
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Handler\/BleHandler\/B10DeviceHandler.swift",
       "kind": "BooleanLiteral",
-      "offset": 603,
+      "offset": 911,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Handler\/BleHandler\/B10DeviceHandler.swift",
       "kind": "BooleanLiteral",
-      "offset": 793,
+      "offset": 1101,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Handler\/BleHandler\/B10DeviceHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 1522,
+      "offset": 1830,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Handler\/BleHandler\/B10DeviceHandler.swift",
       "kind": "Array",
-      "offset": 7952,
+      "offset": 9227,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Handler\/BleHandler\/B10DeviceHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 8002,
+      "offset": 9277,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Handler\/BleHandler\/B10DeviceHandler.swift",
       "kind": "BooleanLiteral",
-      "offset": 8034,
+      "offset": 9309,
       "length": 5,
       "value": "false"
     },
@@ -55200,6 +55200,13 @@
       "offset": 3105,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Handler\/BleHandler\/BleHandler.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13405,
+      "length": 4,
+      "value": "true"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Handler\/LanHandler\/LanHandler.swift",
@@ -57689,175 +57696,175 @@
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "Array",
-      "offset": 15817,
+      "offset": 16864,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 19755,
+      "offset": 20802,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 19791,
+      "offset": 20838,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 19830,
+      "offset": 20877,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 19869,
+      "offset": 20916,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 19894,
+      "offset": 20941,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 19921,
+      "offset": 20968,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "IntegerLiteral",
-      "offset": 20624,
+      "offset": 21671,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "IntegerLiteral",
-      "offset": 20660,
+      "offset": 21707,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 20696,
+      "offset": 21743,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 20730,
+      "offset": 21777,
       "length": 4,
       "value": "\"en\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 20869,
+      "offset": 21916,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 20931,
+      "offset": 21978,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "BooleanLiteral",
-      "offset": 20965,
+      "offset": 22012,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "IntegerLiteral",
-      "offset": 21007,
+      "offset": 22054,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "IntegerLiteral",
-      "offset": 21047,
+      "offset": 22094,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "Array",
-      "offset": 21146,
+      "offset": 22193,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 21218,
+      "offset": 22265,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 24102,
+      "offset": 25149,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 24145,
+      "offset": 25192,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 24184,
+      "offset": 25231,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 24217,
+      "offset": 25264,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 24256,
+      "offset": 25303,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 24292,
+      "offset": 25339,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/roc\/Documents\/Code\/Gizwits\/RongWei\/SDK\/iossdk\/GizwitsiOSSDK\/Services\/GOpenApi.swift",
       "kind": "StringLiteral",
-      "offset": 24331,
+      "offset": 25378,
       "length": 2,
       "value": "\"\""
     }
